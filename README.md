@@ -1,4 +1,4 @@
-# gamebot
+# Powerdpe
 
 Home for various EventBus Bridge clients
 

@@ -1,4 +1,4 @@
-# alfred
+# gamebot
 
 Home for various EventBus Bridge clients
 

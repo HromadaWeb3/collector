@@ -1,4 +1,4 @@
-# Powerdpe
+# collector
 
 Home for various EventBus Bridge clients
 
